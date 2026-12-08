@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Duygu Karakurt</title>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { margin: 0; background: #1a1b27; color: #e4e6f5; font: 17px/1.6 system-ui, sans-serif; }
+  main, header { max-width: 860px; margin: 0 auto; padding: 24px 16px; }
+  h1 { font-size: 2.2rem; margin: 24px 0 4px; color: #bb9af7; }
+  h2 { color: #bb9af7; margin-top: 40px; }
+  a { color: #7dcfff; }
+  nav a { margin-right: 16px; }
+  .cards { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+  .card { background: #24283b; border-radius: 12px; padding: 16px; overflow-wrap: anywhere; }
+  .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Duygu Karakurt</h1>
+  <p>Bilgisayar Mühendisliği 2. sınıf · Kastamonu Üniversitesi</p>
+  <nav>
+    <a href="#hakkimda">Hakkımda</a>
+    <a href="#projeler">Projeler</a>
+    <a href="#ogreniyorum">Öğreniyorum</a>
+    <a href="#iletisim">İletişim</a>
+  </nav>
+</header>
+<main>
+  <section id="hakkimda">
+    <h2>Hakkımda</h2>
+    <p>Yazılım geliştirme, siber güvenlik ve yapay zekâ ile ilgileniyorum.</p>
+  </section>
+
+  <section id="projeler">
+    <h2>Projeler</h2>
+    <div class="cards">
+      <article class="card">
+        <h3>phishing-detector</h3>
+        <p>Phishing URL tespit aracı. Python ile yaptığım bir öğrenme projesi.</p>
+        <a href="https://github.com/duygukrkrt/phishing-detector">Repoyu gör</a>
+      </article>
+      <article class="card">
+        <h3>EngelRadar-AI</h3>
+        <p>Python projesi.</p>
+        <a href="https://github.com/duygukrkrt/EngelRadar-AI">Repoyu gör</a>
+      </article>
+      <article class="card">
+        <h3>Python Kamp Notlarım</h3>
+        <p>Python öğrenirken tuttuğum notlar ve yaptığım pratikler.</p>
+        <a href="https://github.com/duygukrkrt/Atil-Samancioglu-Python-Kamp-Notlarim">Repoyu gör</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="ogreniyorum">
+    <h2>Şu an öğrendiklerim</h2>
+    <ul>
+      <li>Python ve algoritmalar</li>
+      <li>Veri yapıları</li>
+      <li>Siber güvenlik</li>
+      <li>Yapay zekâ uygulamaları</li>
+    </ul>
+  </section>
+
+  <section id="iletisim">
+    <h2>İletişim</h2>
+    <p><a href="https://github.com/duygukrkrt">GitHub</a></p>
+  </section>
+</main>
+</body>
+</html>
