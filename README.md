@@ -16,33 +16,21 @@ Kişisel portfolyo sitem: projelerim, yeteneklerim ve öğrenme yolculuğum tek 
 
 ```
 src/
-├── sections/          # Her sayfa bölümü ayrı dosyada
+├── sections/          
 │   ├── Hero.tsx
 │   ├── About.tsx
 │   ├── Skills.tsx
-│   ├── projects/      # Proje listesi, kart ve detay penceresi
+│   ├── projects/      
 │   ├── Journey.tsx
 │   └── Contact.tsx
-├── components/        # Ortak parçalar: menü, imleç efekti, küçük yardımcılar
-├── data/              # Sitedeki tüm yazılar ve bilgiler
-├── hooks/             # Dil seçimi (useDil)
+├── components/     
+├── data/             
+├── hooks/             
 ├── App.tsx
-├── index.css          # Renkler ve fontlar
+├── index.css          
 └── main.tsx
-public/                # Fotoğraf ve görseller
+public/                
 ```
-
-Tüm metinler `src/data/` klasöründe; siteyi güncellemek için bileşenlere dokunmak gerekmez.
-
-## Bilgisayarda çalıştırma
-
-```bash
-npm install
-npm run dev
-```
-
-Ardından http://localhost:5173 adresini aç.
-
 ## Yayınlama
 
 `main` dalına yapılan her değişiklik siteyi otomatik olarak derleyip yayınlar (`.github/workflows/deploy.yml`).
