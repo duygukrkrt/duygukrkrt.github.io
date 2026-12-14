@@ -1,0 +1,21 @@
+@import "tailwindcss";
+@theme {
+  --color-zemin: #f6e8ed;
+  --color-soft: #e8c5d2;
+  --color-vurgu: #d58ba8;
+  --color-gul: #9c4f70;   /* okunaklılık için vurgu pembesinin koyusu */
+  --color-gri: #b9aeb5;
+  --color-bej: #f4eee9;
+  --color-koyu: #393039;
+  --font-baslik: "Playfair Display", serif;
+  --font-sans: "Poppins", sans-serif;
+}
+html { scroll-behavior: smooth; }
+body { background: var(--color-zemin); color: var(--color-koyu); }
+section[id] { scroll-margin-top: 4.5rem; }
+:focus-visible { outline: 3px solid var(--color-gul); outline-offset: 3px; }
+dialog::backdrop { background: rgb(57 48 57 / 0.6); }
+body:has(dialog[open]) { overflow: hidden; }
+@keyframes suzul { 50% { transform: translateY(-14px) rotate(12deg); } }
+.suzul { animation: suzul 6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .suzul { animation: none; } }
