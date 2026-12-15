@@ -37,5 +37,13 @@ export const projeler: Proje[] = [
     aciklama: {
       tr: "OpenCart ve XAMPP altyapısıyla yerelleştirilmiş e-ticaret mağaza projesi.",
       en: "A localized e-commerce store project built on OpenCart and XAMPP." },
-    alan: ["OpenCart", "XAMPP"] }
+    alan: ["OpenCart", "XAMPP"] },
+    { ad: "PocketVault", etiket: "NEXA Fellowship · Hafta 2",
+    aciklama: {
+      tr: "Kaydettiklerini unutan öğrenciler için kart kutusu. Açılmayan kart zamanla solar. Bitirdiğin karta, ondan ne çıktığını tek cümleyle yazarsın. Boş vaktine sığan kartları filtrelersin.",
+      en: "A card box for students who forget what they save. Unopened cards fade over time. When you finish a card, you write one sentence about what came out of it. You can filter the cards that fit your free time." },
+    alan: ["JavaScript", "IndexedDB", { tr: "Öğrenci aracı", en: "Student tool" }],
+    link: "https://duygukrkrt.github.io/pocketvault/" }
+  
+  
 ];
