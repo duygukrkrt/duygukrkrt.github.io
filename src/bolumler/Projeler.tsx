@@ -49,7 +49,7 @@ function Bilgiler({ p, dil, altAlta = false }: { p: Proje; dil: Dil; altAlta?: b
 function Gorsel({ p, dil, oncelikli }: { p: Proje; dil: Dil; oncelikli?: boolean }) {
   if (p.elle?.cikti) return (
     <figure>
-      <pre className="whitespace-pre-wrap rounded-lg bg-koyu p-5 text-[0.8rem] leading-relaxed text-[#f4edf2] sm:p-8 sm:text-[0.95rem]"><code lang="en">{p.elle.cikti}</code></pre>
+      <pre className="whitespace-pre-wrap wrap-anywhere rounded-lg bg-koyu p-5 text-[0.8rem] leading-relaxed text-[#f4edf2] sm:p-8 sm:text-[0.95rem]"><code lang="en">{p.elle.cikti}</code></pre>
       <figcaption className="mt-3 text-sm text-gri">{yazi[dil].ciktiNot}</figcaption>
     </figure>
   );

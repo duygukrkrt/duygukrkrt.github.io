@@ -50,15 +50,11 @@ export const elle: Record<number, Elle> = {
       en: "I connected a local model to a real tool, kept that tool read-only and inside the notes folder, and logged every call. I developed the code with AI assistance and tested it with a real model on my own computer."
     },
     teknolojiler: ["Python", "Ollama", { tr: "Araç çağırma", en: "Tool calling" }, "unittest"],
-    cikti: `$ python ask.py "What do my notes say about commits?"
+    cikti: `2026-12-25T05:44:48+03:00 tool="search_notes" arguments={"keyword": "commits"} results=0
 
-[tool] tool="search_notes"
-       arguments={"keyword": "commits"}
-       results=1 searched_for="commit"
+2026-12-25T05:46:27+03:00 tool="search_notes" arguments={"keyword": "commit"} results=1
 
-git.md, line 4:
-A commit saves a snapshot of the project
-with a message.`
+2026-12-25T05:49:30+03:00 tool="search_notes" arguments={"keyword": "commits"} results=1 searched_for="commit"`
   },
   [ID.engelRadar]: {
     baslik: "EngelRadar AI",
