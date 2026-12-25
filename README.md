@@ -1,17 +1,17 @@
 # Duygu Karakurt · Portfolyo
 
-Projelerimi, yeteneklerimi ve eğitimimi anlatan kişisel sitem. Türkçe ve İngilizce.
+Projelerimi, yeteneklerimi ve yolculuğumu anlatan kişisel sitem. Türkçe ve İngilizce.
 
-**Canlı site:** https://duygukrkrt.github.io · [English](https://duygukrkrt.github.io/en/)
+**Canlı site:** https://duygukrkrt.github.io
 
 ## Nasıl çalışır?
 
-- Sayfalar React bileşenleriyle yazılır, derleme sırasında HTML'e çevrilir. Tarayıcıya JavaScript gönderilmez.
+- React bileşenleriyle yazılır, derleme sırasında tek bir `index.html` dosyasına paketlenir.
 - Proje listesi elle tutulmaz. `scripts/repolari-cek.mjs` herkese açık repolarımı GitHub API'den çeker.
 - Site her gün ve `main` dalına giren her değişiklikte GitHub Actions ile yeniden yayınlanır.
 - GitHub cevap vermezse yayındaki son liste kullanılır, hiçbir proje silinmez.
 
-React, TypeScript, Vite, Tailwind CSS v4 ve GitHub Pages kullanır.
+React, TypeScript, Vite, Tailwind CSS v4, Motion ve GitHub Pages kullanır.
 
 ## Çalıştırma
 
@@ -30,9 +30,9 @@ npm test         # derlenmiş siteyi ve repo listesini denetle
 | Ne? | Nerede? |
 |-----|---------|
 | Proje metinleri, durum, öne çıkarma sırası | `src/data/projects.ts` |
-| Sayfa yazıları, yetenekler, yolculuk | `src/data/metinler.ts` |
-| İletişim bilgileri | `src/data/site.ts` |
+| Sayfa yazıları, iletişim bilgileri | `src/data/site.ts` |
+| Yetenekler, yolculuk | `src/data/skills.ts`, `src/data/journey.ts` |
 | Ekran görüntüleri | `public/projeler/` |
 | Fotoğraf | `public/foto.jpg` (dosya eklenince girişte kendiliğinden görünür) |
 
-Yeni açılan repo siteye GitHub'daki açıklamasıyla eklenir. Ayrıntılı metin yazmak için `projects.ts` dosyasına reponun GitHub numarasıyla bir kayıt ekle. Reponun konularına (topics) `ders-notu` eklenirse proje "Ders notları ve öğrenme" grubunda görünür. Çatallanan (fork) ve gizli repolar gösterilmez.
+Yeni açılan repo siteye GitHub'daki açıklamasıyla eklenir. Ayrıntılı metin yazmak için `projects.ts` dosyasına reponun GitHub numarasıyla bir kayıt ekle. Reponun konularına (topics) `ders-notu` eklenirse proje "Ders notlarım" grubunda görünür. Çatallanan (fork) ve gizli repolar gösterilmez.
