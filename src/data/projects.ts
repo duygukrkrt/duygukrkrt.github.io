@@ -22,12 +22,12 @@ export const elle: Record<number, Elle> = {
     kisa: { tr: "Kaydedip unuttuğun link ve notları geri getiren kart kutusu", en: "A card box that brings back the links and notes you saved and forgot" },
     durum: "canli",
     sorun: {
-      tr: "Öğrenciler link ve notları kaydedip unutuyor. Saklıca her kartta neden sakladığını sorar, seçtiğin gün kartı önüne getirir ve hâlâ lazım olup olmadığını sorar.",
-      en: "Students save links and notes, then forget them. Saklıca asks why you are keeping each card, brings it back on the day you choose and asks whether you still need it."
+      tr: "Kart eklerken neden sakladığını sorar, seçtiğin gün önüne getirir. Hesap istemez, kartların tarayıcında kalır.",
+      en: "It asks why you are keeping each card and brings it back on the day you choose. No account needed, your cards stay in your browser."
     },
     pay: {
-      tr: "Fikir, kapsam ve ürün kararları bana ait. Gelen geri bildirimleri değerlendirip tasarımı yeniledim, veriyi sunucuya göndermeme kararını verdim. Kodu yapay zekâ desteğiyle geliştirdim.",
-      en: "The idea, scope and product decisions are mine. I reviewed user feedback, redesigned the app around it and decided to keep all data off servers. I developed the code with AI assistance."
+      tr: "Fikri ve kapsamı ben belirledim, ilk kullanıcı geri bildirimlerine göre tasarımı baştan yeniledim.",
+      en: "I set the idea and the scope, then redesigned the app around the first user feedback."
     },
     teknolojiler: ["JavaScript", "HTML", "CSS", "IndexedDB", "Service Worker", "Playwright", "GitHub Actions"],
     gorsel: {
@@ -42,19 +42,16 @@ export const elle: Record<number, Elle> = {
     kisa: { tr: "Notlarında arama yapabilen, bilgisayarında çalışan asistan", en: "An assistant that runs on your computer and can search your notes" },
     durum: "prototip",
     sorun: {
-      tr: "Kendi notlarına soru sorarken notları bir bulut servisine göndermek gerekmesin. Bilgisayarda çalışan model, gerektiğinde notlarda arama yapan tek bir aracı çağırıp cevap veriyor.",
-      en: "Asking questions about your own notes should not require sending them to a cloud service. A model running on your computer calls a single search tool when it needs the notes, then answers."
+      tr: "Bilgisayarında çalışan bir model, sorunu cevaplamak için notlarında arama yapar. Notlar hiçbir yere gönderilmez.",
+      en: "A model running on your own computer searches your notes to answer a question. The notes are not sent anywhere."
     },
     pay: {
-      tr: "Yerel modeli gerçek bir araca bağladım. Aracı salt okunur tuttum, notlar klasörüyle sınırladım ve her çağrıyı kayda aldım. Kodu yapay zekâ desteğiyle geliştirdim, kendi bilgisayarımda gerçek modelle denedim.",
-      en: "I connected a local model to a real tool, kept that tool read-only and inside the notes folder, and logged every call. I developed the code with AI assistance and tested it with a real model on my own computer."
+      tr: "Aracı salt okunur tuttum ve her çağrıyı kayda aldım. Kayıtlar, çoğul yazılan kelimelerin bulunamadığını gösterdi; düzelttim.",
+      en: "I kept the tool read-only and logged every call. The log showed that plural words were not found, so I fixed it."
     },
     teknolojiler: ["Python", "Ollama", { tr: "Araç çağırma", en: "Tool calling" }, "unittest"],
-    cikti: `2026-12-25T05:44:48+03:00 tool="search_notes" arguments={"keyword": "commits"} results=0
-
-2026-12-25T05:46:27+03:00 tool="search_notes" arguments={"keyword": "commit"} results=1
-
-2026-12-25T05:49:30+03:00 tool="search_notes" arguments={"keyword": "commits"} results=1 searched_for="commit"`
+    // Kaynak: notes-assistant/docs/notes.md içindeki gerçek kayıt
+    aramalar: [{ kelime: "commits", sonuc: 0 }, { kelime: "commit", sonuc: 1 }, { kelime: "commits", sonuc: 1, duzeldi: true }]
   },
   [ID.engelRadar]: {
     baslik: "EngelRadar AI",
@@ -63,30 +60,31 @@ export const elle: Record<number, Elle> = {
     kisa: { tr: "Şehirdeki erişim engellerini fotoğraftan raporlayan uygulama", en: "An app that reports accessibility barriers in the city from a photo" },
     durum: "prototip",
     sorun: {
-      tr: "Bozuk kaldırım veya kapalı rampa gibi engelleri belediyeye bildirmek zahmetli. Fotoğraf ve konumdan sorun türü, risk puanı ve dilekçe metni üretip belediye panelinde listeliyor.",
-      en: "Reporting barriers such as broken pavements or blocked ramps to a municipality is tedious. The app turns a photo and a location into an issue type, a risk score and a petition, then lists it on a municipal dashboard."
+      tr: "Bozuk kaldırım veya kapalı rampanın fotoğrafından sorun türünü, risk puanını ve dilekçe metnini çıkarır, belediye panelinde listeler.",
+      en: "From a photo of a broken pavement or blocked ramp it works out the issue type, a risk score and a petition, then lists them on a municipal dashboard."
     },
     pay: {
-      tr: "6 saatlik hackathonda takım olarak geliştirdik. Kodu ve belgeleri bu repoda ben yayımladım.",
-      en: "We built it as a team in a 6-hour hackathon. I published the code and documentation in this repository."
+      tr: "6 saatlik hackathonda takım olarak geliştirdik.",
+      en: "We built it as a team in a 6-hour hackathon."
     },
     teknolojiler: ["Python", "Streamlit", "Gemini API", "Pandas", "Pillow"],
     gorsel: {
-      ad: "engelradar", en: 1400, boy: 1050,
+      ad: "engelradar", en: 940, boy: 800,
       alt: { tr: "EngelRadar AI belediye paneli: bildirim sayıları ve risk puanlı bildirim tablosu", en: "EngelRadar AI municipal dashboard in Turkish: report counts and a table of reports with risk scores" },
       not: { tr: "Belediye paneli, koddaki örnek kayıtlarla", en: "Municipal dashboard with the sample records in the code (Turkish interface)" }
     }
   },
   [ID.modelKarsilastirma]: {
     baslik: { tr: "Model Karşılaştırma", en: "AI Model Comparison" },
+    kisa: { tr: "Aynı görevlerde beş yapay zekâ modelini karşılaştıran deney", en: "An experiment comparing five AI models on the same tasks" },
     durum: "gelistiriliyor",
     sorun: {
-      tr: "Hangi yapay zekâ modeli hangi işte ve hangi prompt yöntemiyle daha iyi? 4 farklı görev, 4 prompt yöntemiyle 5 modele yaptırılıp aynı ölçütlerle karşılaştırılıyor.",
-      en: "Which AI model does better at which task, and with which prompting method? Five models get four tasks with four prompting methods each, and the results are compared on the same criteria."
+      tr: "5 yapay zekâ modeline aynı 4 görevi 4 farklı prompt yöntemiyle yaptırdım: 80 çıktı.",
+      en: "I gave 5 AI models the same 4 tasks with 4 prompting methods each: 80 outputs."
     },
     pay: {
-      tr: "Görevleri ve prompt yöntemlerini belirledim, modellerin çıktılarını topladım. Puanlama taslak halinde, sonuçları henüz yazmadım.",
-      en: "I defined the tasks and prompting methods and collected the model outputs. Scoring is still a draft and I have not written the conclusions yet."
+      tr: "Çıktılar hazır, puanlama sürüyor.",
+      en: "The outputs are in, scoring is under way."
     },
     teknolojiler: [{ tr: "Prompt tasarımı", en: "Prompt design" }, "Python", "HTML", "SVG"],
     gorsel: {
@@ -97,17 +95,20 @@ export const elle: Record<number, Elle> = {
   },
   [ID.phishingDetector]: {
     baslik: "Phishing Detector",
+    kisa: { tr: "Oltalama bağlantılarını adresinden tanımayı hedefleyen araç", en: "A tool that aims to spot phishing links from their address" },
     etiket: { tr: "Siber güvenlik", en: "Cybersecurity" },
     durum: "gelistiriliyor",
     sorun: {
-      tr: "Oltalama bağlantılarını adresin kendisinden tanımak. Proje henüz geliştirme aşamasında: şu an adresten özellik çıkarıyor, tespit yapan makine öğrenmesi modeli henüz yok.",
-      en: "Recognising phishing links from the address itself. The project is still in development: it currently extracts features from a URL, and the machine learning model that will do the detection does not exist yet."
+      tr: "Bir bağlantının oltalama olup olmadığını adresine bakarak anlamayı hedefliyor.",
+      en: "It aims to tell whether a link is a phishing link by looking at its address."
     },
     pay: {
-      tr: "Uzunluk, nokta ve tire sayısı, @ işareti, IP adresi ve şüpheli kelime özelliklerini çıkaran Python kodunu yazdım.",
-      en: "I wrote the Python code that extracts length, dot and hyphen counts, the @ sign, IP addresses and suspicious words."
+      tr: "Adresten özellik çıkaran bölümü yazdım. Sırada bu özelliklerle karar verecek model var.",
+      en: "I wrote the part that extracts features from the address. The model that will decide from them comes next."
     },
-    teknolojiler: ["Python", { tr: "URL analizi", en: "URL analysis" }]
+    teknolojiler: ["Python", { tr: "URL analizi", en: "URL analysis" }],
+    // Reponun features.py dosyasındaki örnek adres ve gerçek çıktısı
+    adres: { url: "http://secure-login.example.com/verify", uzunluk: 38, nokta: 2, tire: 1, kelime: 3 }
   },
   [ID.webLab]: {
     baslik: { tr: "Web Lab Dersleri", en: "Web Lab Exercises" },
@@ -132,8 +133,8 @@ const yeniOnce = (a: Proje, b: Proje) => b.guncelleme.localeCompare(a.guncelleme
 
 export function grupla(repolar: Repo[]) {
   const hepsi: Proje[] = repolar.map(r => ({ ...r, elle: elle[r.id] }));
-  const ders = hepsi.filter(p => (p.elle ? p.elle.ders : dersMi(p))).sort(yeniOnce);
-  const projeler = hepsi.filter(p => !ders.includes(p));
-  const one = projeler.filter(p => p.elle?.one).sort((a, b) => a.elle!.one! - b.elle!.one!);
-  return { one, diger: projeler.filter(p => !one.includes(p)).sort(yeniOnce), ders };
+  const dersler = hepsi.filter(p => (p.elle ? p.elle.ders : dersMi(p))).sort(yeniOnce);
+  const projeler = hepsi.filter(p => !dersler.includes(p))
+    .sort((a, b) => (a.elle?.one ?? 99) - (b.elle?.one ?? 99) || yeniOnce(a, b));
+  return { projeler, dersler };
 }
