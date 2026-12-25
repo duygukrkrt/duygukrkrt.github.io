@@ -6,12 +6,20 @@ export const SITE = "https://duygukrkrt.github.io";
 
 export const yazi = {
   tr: {
-    baslik: "Duygu Karakurt | Yazılım mühendisliği ve siber güvenlik stajı",
+    baslik: "Duygu Karakurt | Yazılım ve siber güvenlik projeleri",
     ozet: "Kastamonu Üniversitesi 2. sınıf bilgisayar mühendisliği öğrencisi Duygu Karakurt'un projeleri. Yazılım mühendisliği veya siber güvenlik stajı arıyor.",
     atla: "İçeriğe geç", menuAdi: "Ana menü", digerDil: "English", yeniSekme: "yeni sekmede açılır",
-    menu: { projeler: "Projeler", yetenekler: "Yetenekler", yolculuk: "Yolculuk", iletisim: "İletişim" },
-    kim: "Kastamonu Üniversitesi'nde 2. sınıf bilgisayar mühendisliği öğrencisiyim.",
-    ariyorum: "Yazılım mühendisliği veya siber güvenlik stajı arıyorum.",
+    menu: { hakkimda: "Hakkımda", projeler: "Projeler", yetenekler: "Yetenekler", yolculuk: "Yolculuk", iletisim: "İletişim" },
+    selam: "Merhaba, ben",
+    kim: "Kastamonu Üniversitesi'nde bilgisayar mühendisliği okuyorum. Web uygulamaları ve yapay zekâ araçları geliştiriyor, siber güvenlik eğitimi alıyorum.",
+    ariyorum: "2. sınıftayım, yazılım mühendisliği veya siber güvenlik alanında staj arıyorum.",
+    alan: "Bilgisayar mühendisliği öğrencisi",
+    hakkimda: "Hakkımda",
+    bio: [
+      "Saklıca'nın ilk sürümünü yayımladıktan sonra gelen geri bildirimleri tek tek okudum, neyi değiştireceğime ve neyi bilerek yapmayacağıma karar verdim. Tasarımı buna göre yeniledim.",
+      "Siber Vatan Programı'nda siber güvenlik eğitimi alıyor, Nexa Fellowship'te teknik görevler üzerinde çalışıyorum. Bir hackathonda ve Ar-Ge fikir yarışmalarında yer aldım.",
+      "Şu sıralar oltalama bağlantılarını tanıyan bir araç geliştiriyor, yapay zekâ modellerini aynı görevlerde karşılaştırıyorum."
+    ],
     epostaGonder: "E-posta gönder", oneCikan: "Öne çıkan projeler",
     projeler: "Projeler", digerProjeler: "Diğer projeler", ders: "Ders notları ve öğrenme",
     sorun: "Sorun", pay: "Benim payım", teknoloji: "Teknolojiler", durumu: "Durum", guncelleme: "Son güncelleme",
@@ -21,15 +29,23 @@ export const yazi = {
     yetenekler: "Yetenekler", kanit: "Projelerimde kullandıklarım", ayrica: "Ayrıca çalıştığım konular ve araçlar", buSite: "Bu site",
     yolculuk: "Eğitim ve yolculuk",
     diller: "Diller", dilDetay: "Türkçe (ana dil), İngilizce (A2/B1, teknik okuma)", konum: "Konum", ilgi: "İlgi alanları", ilgiler: "Siber güvenlik, yapay zekâ, web geliştirme",
-    iletisim: "Staj için bana yazın", ulas: "Yazılım mühendisliği ve siber güvenlik stajlarıyla ilgileniyorum. Bana e-postayla ulaşabilirsiniz."
+    iletisim: "İletişime geçelim", ulas: "Staj, proje veya bir soru için bana e-postayla ulaşabilirsiniz.", kaynak: "Bu sitenin kodu"
   },
   en: {
-    baslik: "Duygu Karakurt | Software engineering and cybersecurity internship",
+    baslik: "Duygu Karakurt | Software and cybersecurity projects",
     ozet: "Projects by Duygu Karakurt, a second-year computer engineering student at Kastamonu University looking for a software engineering or cybersecurity internship.",
     atla: "Skip to content", menuAdi: "Main menu", digerDil: "Türkçe", yeniSekme: "opens in a new tab",
-    menu: { projeler: "Projects", yetenekler: "Skills", yolculuk: "Journey", iletisim: "Contact" },
-    kim: "I'm a second-year computer engineering student at Kastamonu University.",
-    ariyorum: "I'm looking for a software engineering or cybersecurity internship.",
+    menu: { hakkimda: "About", projeler: "Projects", yetenekler: "Skills", yolculuk: "Journey", iletisim: "Contact" },
+    selam: "Hi, I'm",
+    kim: "I study computer engineering at Kastamonu University. I build web apps and AI tools, and I'm training in cybersecurity.",
+    ariyorum: "I'm in my second year and looking for a software engineering or cybersecurity internship.",
+    alan: "Computer engineering student",
+    hakkimda: "About me",
+    bio: [
+      "After releasing the first version of Saklıca, I read every piece of feedback and decided what to change and what to leave out on purpose. Then I redesigned the app around it.",
+      "I'm training in cybersecurity in the Siber Vatan Program and working on technical tasks in the Nexa Fellowship. I have taken part in a hackathon and in R&D idea competitions.",
+      "Right now I'm building a tool that recognises phishing links and comparing AI models on the same set of tasks."
+    ],
     epostaGonder: "Send an email", oneCikan: "Featured projects",
     projeler: "Projects", digerProjeler: "More projects", ders: "Course notes and learning",
     sorun: "Problem", pay: "My part", teknoloji: "Technologies", durumu: "Status", guncelleme: "Last updated",
@@ -39,7 +55,7 @@ export const yazi = {
     yetenekler: "Skills", kanit: "Used in my projects", ayrica: "Other topics and tools I have worked with", buSite: "This site",
     yolculuk: "Education and journey",
     diller: "Languages", dilDetay: "Turkish (native), English (A2/B1, technical reading)", konum: "Location", ilgi: "Interests", ilgiler: "Cybersecurity, artificial intelligence, web development",
-    iletisim: "Get in touch about an internship", ulas: "I'm interested in software engineering and cybersecurity internships. You can reach me by email."
+    iletisim: "Let's get in touch", ulas: "Email me about an internship, a project or a question.", kaynak: "Source code of this site"
   }
 };
 

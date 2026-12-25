@@ -13,7 +13,8 @@ const say = (metin, parca) => metin.split(parca).length - 1;
 
 for (const [dil, html] of Object.entries(sayfalar)) {
   test(`${dil}: içerik JavaScript olmadan HTML'de`, () => {
-    assert.match(html, /<h1[^>]*>Duygu<br\/?>Karakurt<\/h1>/);
+    assert.match(html, /<h1[^>]*>.*Duygu Karakurt<\/h1>/);
+    assert.ok(html.includes('id="hakkimda"'));
     assert.equal(say(html, "<script"), 0);
   });
 

@@ -105,7 +105,7 @@ function Diger({ p, dil, kucuk = false }: { p: Proje; dil: Dil; kucuk?: boolean 
 export default function Projeler({ dil, one, diger, ders }: { dil: Dil; one: Proje[]; diger: Proje[]; ders: Proje[] }) {
   const y = yazi[dil];
   return (
-    <section id="projeler" className={`${kap} pb-16`}>
+    <section id="projeler" className={`${kap} py-12 sm:py-16`}>
       <Baslik>{y.projeler}</Baslik>
       <div className="mt-8 space-y-12 lg:space-y-16">{one.map((p, i) => <OneCikan key={p.id} p={p} dil={dil} ilk={i === 0} />)}</div>
       {diger.length > 0 && <>
