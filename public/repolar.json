@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1300540983,
+    "ad": "Atil-Samancioglu-Python-Kamp-Notlarim",
+    "aciklama": "Sıfırdan başladığım Python serüveninde öğrendiğim tüm konuları, yaptığım pratikleri ve kamp notlarımı bir araya getirdiğim dijital kütüphanem. ",
+    "dil": "Jupyter Notebook",
+    "guncelleme": "2026-07-22T14:04:34Z",
+    "link": "https://github.com/duygukrkrt/Atil-Samancioglu-Python-Kamp-Notlarim",
+    "canli": null,
+    "konular": []
+  },
+  {
+    "id": 1404494981,
+    "ad": "Web-Lab-Dersleri-Notlarim",
+    "aciklama": null,
+    "dil": "HTML",
+    "guncelleme": "2026-11-03T16:30:58Z",
+    "link": "https://github.com/duygukrkrt/Web-Lab-Dersleri-Notlarim",
+    "canli": null,
+    "konular": []
+  },
+  {
+    "id": 1432255394,
+    "ad": "EngelRadar-AI",
+    "aciklama": null,
+    "dil": "Python",
+    "guncelleme": "2026-10-24T14:28:30Z",
+    "link": "https://github.com/duygukrkrt/EngelRadar-AI",
+    "canli": null,
+    "konular": []
+  },
+  {
+    "id": 1489056449,
+    "ad": "phishing-detector",
+    "aciklama": "Phishing URL tespit aracı - öğrenme projesi",
+    "dil": "Python",
+    "guncelleme": "2026-12-10T23:14:39Z",
+    "link": "https://github.com/duygukrkrt/phishing-detector",
+    "canli": null,
+    "konular": []
+  },
+  {
+    "id": 1496822748,
+    "ad": "saklica",
+    "aciklama": "Öğrencilerin unuttukları notları kartlarla sakladığı bir kutu. Açılmayan kartlar zamanla solar, bitirdiğin kartın sonunda yazdığın tek cümle saklanır.",
+    "dil": "JavaScript",
+    "guncelleme": "2026-12-25T01:44:47Z",
+    "link": "https://github.com/duygukrkrt/saklica",
+    "canli": "https://duygukrkrt.github.io/saklica/",
+    "konular": [
+      "css",
+      "html",
+      "indexeddb",
+      "javascript",
+      "localstorage",
+      "pocketvault",
+      "student"
+    ]
+  },
+  {
+    "id": 1505369883,
+    "ad": "model-karsilastirma",
+    "aciklama": "4 farklı görevi 4 prompt yöntemiyle 5 yapay zeka modeline yaptırıp kalite ve maliyet karşılaştırması.",
+    "dil": "HTML",
+    "guncelleme": "2026-12-25T02:45:27Z",
+    "link": "https://github.com/duygukrkrt/model-karsilastirma",
+    "canli": null,
+    "konular": []
+  },
+  {
+    "id": 1507855399,
+    "ad": "notes-assistant",
+    "aciklama": "A small terminal assistant that calls a tool to search local notes.",
+    "dil": "Python",
+    "guncelleme": "2026-12-25T02:53:25Z",
+    "link": "https://github.com/duygukrkrt/notes-assistant",
+    "canli": null,
+    "konular": []
+  }
+]
