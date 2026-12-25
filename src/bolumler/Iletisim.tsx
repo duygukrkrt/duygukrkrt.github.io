@@ -16,6 +16,10 @@ export default function Iletisim({ dil }: { dil: Dil }) {
           <Dis dil={dil} href={kisi.linkedin} className={link}>LinkedIn</Dis>
           <Dis dil={dil} href={kisi.github} className={link}>GitHub</Dis>
         </div>
+        <p className="mt-12 flex flex-wrap gap-x-6 border-t border-white/20 pt-5 text-sm text-[#d9ced7]">
+          <span className="inline-flex min-h-11 items-center">{kisi.ad}</span>
+          <Dis dil={dil} href="https://github.com/duygukrkrt/duygukrkrt.github.io" className={link}>{y.kaynak}</Dis>
+        </p>
       </div>
     </footer>
   );

@@ -1,5 +1,6 @@
 import { renderToStaticMarkup } from "react-dom/server";
 import Giris from "./bolumler/Giris";
+import Hakkimda from "./bolumler/Hakkimda";
 import Iletisim from "./bolumler/Iletisim";
 import Projeler from "./bolumler/Projeler";
 import Ust from "./bolumler/Ust";
@@ -35,7 +36,7 @@ function Head({ dil }: { dil: Dil }) {
     <meta property="og:image" content={`${SITE}/og-${dil}.png`} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={`${kisi.ad}. ${y.ariyorum}`} />
+    <meta property="og:image:alt" content={`${kisi.ad}. ${y.alan}`} />
     <meta name="twitter:card" content="summary_large_image" />
   </>;
 }
@@ -48,6 +49,7 @@ export function render({ dil, repolar, foto }: Girdi) {
       <Ust dil={dil} />
       <main id="icerik" tabIndex={-1} className="outline-none">
         <Giris dil={dil} one={one} foto={foto} />
+        <Hakkimda dil={dil} />
         <Projeler dil={dil} one={one} diger={diger} ders={ders} />
         <Yetenekler dil={dil} projeler={[...one, ...diger, ...ders]} />
         <Yolculuk dil={dil} />

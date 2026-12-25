@@ -13,8 +13,8 @@ export function Dis({ href, dil, className = "", children, ad }: { href: string;
   );
 }
 
-export const birincil = "inline-flex min-h-11 items-center rounded-md bg-pembe px-4 sm:px-5 py-2 font-semibold text-white hover:bg-murekkep";
-export const ikincil = "inline-flex min-h-11 items-center rounded-md border border-murekkep/30 px-4 sm:px-5 py-2 font-semibold hover:border-murekkep hover:bg-murekkep hover:text-white";
+export const birincil = "inline-flex min-h-11 items-center rounded-md bg-pembe px-3.5 sm:px-5 py-2 font-semibold text-white hover:bg-murekkep";
+export const ikincil = "inline-flex min-h-11 items-center rounded-md border border-murekkep/30 px-3.5 sm:px-5 py-2 font-semibold hover:border-murekkep hover:bg-murekkep hover:text-white";
 export const baglanti = "inline-flex min-h-11 items-center font-semibold text-pembe underline decoration-1 underline-offset-4 hover:text-murekkep";
 
 export function Baslik({ children }: { children: ReactNode }) {

@@ -7,6 +7,7 @@
   --color-gri: #655c66;
   --color-cizgi: #e3dce2;
   --color-pembe: #b3376a;       /* kimlik rengi: yalnızca vurgu, bağlantı ve durum için */
+  --color-pudra: #f6dfe8;       /* giriş görselinin zemini */
   --color-pembe-acik: #f3a9c4;  /* koyu zemin üzerindeki vurgu */
   --color-koyu: #241c25;
   --font-sans: "Schibsted Grotesk Variable", system-ui, sans-serif;
