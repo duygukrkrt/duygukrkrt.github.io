@@ -1,26 +1,21 @@
 @import "tailwindcss";
-@import "@fontsource-variable/schibsted-grotesk";
-
 @theme {
-  --color-zemin: #fcfbfc;
-  --color-murekkep: #211b22;
-  --color-gri: #655c66;
-  --color-cizgi: #e3dce2;
-  --color-pembe: #b3376a;       /* kimlik rengi: yalnızca vurgu, bağlantı ve durum için */
-  --color-pudra: #f6dfe8;       /* giriş görselinin zemini */
-  --color-pembe-acik: #f3a9c4;  /* koyu zemin üzerindeki vurgu */
-  --color-koyu: #241c25;
-  --font-sans: "Schibsted Grotesk Variable", system-ui, sans-serif;
+  --color-zemin: #f6e8ed;
+  --color-soft: #e8c5d2;
+  --color-vurgu: #d58ba8;
+  --color-gul: #9c4f70;   /* okunaklılık için vurgu pembesinin koyusu */
+  --color-gri: #b9aeb5;
+  --color-bej: #f4eee9;
+  --color-koyu: #393039;
+  --font-baslik: "Playfair Display", serif;
+  --font-sans: "Poppins", sans-serif;
 }
-
-@layer base {
-  html { color-scheme: light; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
-  body { background: var(--color-zemin); color: var(--color-murekkep); line-height: 1.6; }
-  h1, h2, h3 { text-wrap: balance; letter-spacing: -0.02em; }
-  p { text-wrap: pretty; }
-  ::selection { background: var(--color-pembe); color: white; }
-  :focus-visible { outline: 3px solid var(--color-pembe); outline-offset: 3px; border-radius: 3px; }
-  .bg-koyu :focus-visible { outline-color: var(--color-pembe-acik); }
-}
-
-@media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+html { scroll-behavior: smooth; }
+body { background: var(--color-zemin); color: var(--color-koyu); }
+section[id] { scroll-margin-top: 4.5rem; }
+:focus-visible { outline: 3px solid var(--color-gul); outline-offset: 3px; }
+dialog::backdrop { background: rgb(57 48 57 / 0.6); }
+body:has(dialog[open]) { overflow: hidden; }
+@keyframes suzul { 50% { transform: translateY(-14px) rotate(12deg); } }
+.suzul { animation: suzul 6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .suzul { animation: none; } }
