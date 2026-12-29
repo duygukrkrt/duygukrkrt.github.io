@@ -1,28 +1,29 @@
-import { Code2, Globe, ShieldCheck, Wrench } from "lucide-react";
 import { yazi } from "../data/site";
-import { beceriler } from "../data/skills";
+import { elle } from "../data/projects";
+import { beceriler, type Beceri } from "../data/skills";
+import repolar from "../../public/repolar.json";
 import { cevir, type Dil, type M } from "../data/types";
-import { Baslik, Belir, kap } from "../components/ui";
+import { Baslik, kap } from "../components/ui";
 
-const ikonlar = [Code2, Globe, ShieldCheck, Wrench];
+const yayinda = new Set<number>(repolar.map(r => r.id));
 
 export default function Skills({ dil }: { dil: Dil }) {
   const y = yazi[dil];
   const c = (m: M) => cevir(m, dil);
+  // Silinen ya da gizlenen repo burada da anılmaz.
+  const yerler = (b: Beceri) => (b.nerede ?? []).flatMap(n => n === "site" ? [y.buSite] : yayinda.has(n) ? [c(elle[n].baslik)] : []).join(", ");
   return (
-    <section id="skills" className={`${kap} py-16`}>
-      <Baslik no="03">{y.yetenekler}</Baslik>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        {beceriler.map((b, i) => {
-          const I = ikonlar[i % ikonlar.length];
-          return (
-            <Belir key={i} className="rounded-3xl border border-soft bg-white/70 p-5">
-              <span className="inline-grid h-11 w-11 place-items-center rounded-2xl bg-zemin text-gul"><I size={22} /></span>
-              <h3 className="mt-4 font-baslik text-xl">{c(b.baslik)}</h3>
-              <ul className="mt-3 space-y-1 text-sm">{b.liste.map(x => <li key={c(x)}>{c(x)}</li>)}</ul>
-            </Belir>
-          );
-        })}
+    <section id="skills" className="bg-yuzey">
+      <div className={`${kap} py-[clamp(3.5rem,7vw,6.5rem)]`}>
+        <Baslik>{y.yetenekler}</Baslik>
+        {beceriler.map((b, i) => (
+          <div key={i} className="grid gap-x-12 gap-y-4 border-t border-cizgi py-6 lg:grid-cols-[14em_minmax(0,1fr)]">
+            <h3 className="font-semibold text-buz">{c(b.baslik)}</h3>
+            <ul className="grid gap-x-8 gap-y-5 sm:grid-cols-2 xl:grid-cols-3">
+              {b.liste.map(x => <li key={c(x.ad)}><span className="text-xl font-medium">{c(x.ad)}</span><span className="block text-soluk">{yerler(x)}</span></li>)}
+            </ul>
+          </div>
+        ))}
       </div>
     </section>
   );

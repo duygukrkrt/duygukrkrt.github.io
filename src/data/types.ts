@@ -8,13 +8,18 @@ export type Repo = { id: number; ad: string; aciklama: string | null; dil: strin
 
 /** Bir repo için elle yazılan bilgiler. */
 export type Elle = {
-  baslik: M; etiket?: M; kisa?: M; sorun: M; pay: M; teknolojiler: M[]; durum?: Durum;
+  baslik: M; etiket?: M; kisa?: M; teknolojiler: M[]; durum?: Durum;
+  /** Projenin hikâyesi: sorun, karar, sonuç gibi kısa başlıklar */
+  adimlar?: { baslik: M; metin: M }[];
+  /** Ders notu gruplarında görünen tek cümle */
+  pay?: M;
   /** 1 en başta olacak şekilde öne çıkarma sırası */
   one?: number;
   ders?: boolean;
   gorsel?: { ad: string; en: number; boy: number; alt: M; not: M };
   aramalar?: { kelime: string; sonuc: number; duzeldi?: boolean }[];
-  adres?: { url: string; uzunluk: number; nokta: number; tire: number; kelime: number };
+  /** İlk ekrandaki bağlantı aracına yönlendirir */
+  dene?: boolean;
 };
 
 export type Proje = Repo & { elle?: Elle };
