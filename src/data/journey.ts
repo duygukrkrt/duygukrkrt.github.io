@@ -6,9 +6,7 @@ export const simdi: Kayit[] = [
   { baslik: { tr: "Kastamonu Üniversitesi", en: "Kastamonu University" },
     detay: { tr: "2025'te başladım, bilgisayar mühendisliği 2. sınıftayım.", en: "I started in 2025 and I'm in my second year of computer engineering." } },
   { baslik: { tr: "Siber Vatan Programı", en: "Siber Vatan Program" },
-    detay: { tr: "Siber güvenlik eğitimi alıyor, laboratuvarda uygulama yapıyorum.", en: "I'm training in cybersecurity and practising in labs." } },
-  { baslik: "Nexa Fellowship",
-    detay: { tr: "Teknik görevler üzerinde çalışıyorum. Saklıca burada, ikinci haftanın görevi olarak başladı.", en: "I work on technical tasks. Saklıca started here as my week two task." } }
+    detay: { tr: "Siber güvenlik eğitimi alıyor, laboratuvarda uygulama yapıyorum.", en: "I'm training in cybersecurity and practising in labs." } }
 ];
 
 export const buguneKadar: Kayit[] = [

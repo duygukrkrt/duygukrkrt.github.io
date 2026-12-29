@@ -17,7 +17,6 @@ export const ID = {
 export const elle: Record<number, Elle> = {
   [ID.saklica]: {
     baslik: "Saklıca",
-    etiket: "NEXA Fellowship",
     one: 1,
     kisa: { tr: "Kaydedip unuttuğun link ve notları geri getiren kart kutusu", en: "A card box that brings back the links and notes you saved and forgot" },
     durum: "canli",
