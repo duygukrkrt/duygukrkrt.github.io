@@ -9,9 +9,10 @@ Projelerimi, yeteneklerimi ve yolculuğumu anlatan kişisel sitem. Türkçe ve �
 - React bileşenleriyle yazılır, derleme sırasında tek bir `index.html` dosyasına paketlenir.
 - Proje listesi elle tutulmaz. `scripts/repolari-cek.mjs` herkese açık repolarımı GitHub API'den çeker.
 - Site her gün ve `main` dalına giren her değişiklikte GitHub Actions ile yeniden yayınlanır.
+- İlk ekrandaki bağlantı aracı, [phishing-detector](https://github.com/duygukrkrt/phishing-detector) reposundaki `features.py` dosyasının tarayıcı karşılığıdır (`src/lib/baglanti.ts`).
 - GitHub cevap vermezse yayındaki son liste kullanılır, hiçbir proje silinmez.
 
-React, TypeScript, Vite, Tailwind CSS v4, Motion ve GitHub Pages kullanır.
+React, TypeScript, Vite, Tailwind CSS v4 ve GitHub Pages kullanır.
 
 ## Çalıştırma
 
@@ -33,6 +34,6 @@ npm test         # derlenmiş siteyi ve repo listesini denetle
 | Sayfa yazıları, iletişim bilgileri | `src/data/site.ts` |
 | Yetenekler, yolculuk | `src/data/skills.ts`, `src/data/journey.ts` |
 | Ekran görüntüleri | `public/projeler/` |
-| Fotoğraf | `public/foto.jpg` (dosya eklenince girişte kendiliğinden görünür) |
+| Fotoğraf | `public/foto.jpg` (dosya eklenince Hakkımda bölümünde kendiliğinden görünür) |
 
 Yeni açılan repo siteye GitHub'daki açıklamasıyla eklenir. Ayrıntılı metin yazmak için `projects.ts` dosyasına reponun GitHub numarasıyla bir kayıt ekle. Reponun konularına (topics) `ders-notu` eklenirse proje "Ders notlarım" grubunda görünür. Çatallanan (fork) ve gizli repolar gösterilmez.
